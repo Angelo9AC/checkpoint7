@@ -26,7 +26,7 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 
-install(DIRECTORY urdf launch meshes rviz
+install(DIRECTORY urdf launch meshes rviz xacro
   DESTINATION share/${PROJECT_NAME}
 )
 
