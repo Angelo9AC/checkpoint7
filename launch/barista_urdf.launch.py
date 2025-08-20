@@ -62,7 +62,7 @@ def generate_launch_description():
     rviz_config_file = os.path.join(
         get_package_share_directory(package_name),
         'rviz',
-        'rviz.rviz'
+        'rviz2.rviz'
     )
     rviz_node = Node(
         package='rviz2',
